@@ -1,0 +1,54 @@
+<form id="appointmentForm" class="space-y-4">
+          <div>
+            <input
+              type="text"
+              id="name"
+              placeholder="Full name"
+              required
+              class="w-full px-5 py-3.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition"
+            />
+          </div>
+
+          <div>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Phone number"
+              required
+              class="w-full px-5 py-3.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition"
+            />
+          </div>
+
+          <div>
+            <input
+              type="text"
+              id="test"
+              placeholder="Test / Package Required"
+              required
+              class="w-full px-5 py-3.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition"
+            />
+          </div>
+
+          <div>
+            <textarea
+              id="notes"
+              placeholder="Additional Notes (Optional)"
+              rows="4"
+              class="w-full px-5 py-3.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand transition resize-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-brand text-white font-semibold py-4 rounded-xl hover:bg-brand-dark transition shadow-md mt-2"
+          >
+            Send Request
+          </button>
+        </form>
+
+        <div
+          id="form-success"
+          class="hidden mt-4 text-green-600 bg-green-50 p-4 rounded-lg text-sm font-medium border border-green-100 text-center"
+        >
+          Request sent successfully! We will call you shortly.
+        </div>
